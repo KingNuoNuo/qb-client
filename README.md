@@ -271,9 +271,9 @@ python _static_check.py
 | --- | ---: |
 | 页面浏览量 | 9 |
 | 独立访客 | 4 |
-| 克隆次数 | 173 |
+| 克隆次数 | 172 |
 | 独立克隆者 | 79 |
 
-<sub>数据窗口 2026-11-17 ~ 2026-11-30 · 由 GitHub Actions 每日更新于 2026-12-01 · 来源：GitHub Traffic API（仅统计最近 14 天）</sub>
+<sub>数据窗口 2026-11-18 ~ 2026-12-01 · 由 GitHub Actions 每日更新于 2026-12-03 · 来源：GitHub Traffic API（仅统计最近 14 天）</sub>
 
 <!-- traffic:end -->
